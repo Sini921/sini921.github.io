@@ -3123,16 +3123,16 @@ Name: Indicators(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/indicators/js.json
 
 Package: com.sini921.kayokolite
-Version: 4.3.3-14
+Version: 4.3.3-15
 Architecture: iphoneos-arm64
 Maintainer: SINI
 Installed-Size: 3128
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
-Filename: rootless/com.sini921.kayokolite_4.3.3-14_iphoneos-arm64.deb
-Size: 806796
-MD5sum: f1a399f965a5c8a16b8da32d7ddc07c8
-SHA1: 69e6f766f809bb9ca78999b9ab6935441b5eb1a1
-SHA256: 28683885e38f7eae0b17e956fb7d40ec901511bdd731c0d7a0d95bae8690fb6d
+Filename: rootless/com.sini921.kayokolite_4.3.3-15_iphoneos-arm64.deb
+Size: 802698
+MD5sum: 1959b6b452d45c33d65cfa64de1edf17
+SHA1: 15e27e2c9bf16344b91feece5d5e04b2e6306f6a
+SHA256: 74f41bbdf320623d57fe36fc123d481e676e7fc883b231296f4d8a8ce2576623
 Section: 越狱插件
 Description: 基于82Flex的Kayoko开源项目重新修改编译
 Author: SINI
@@ -4166,16 +4166,16 @@ Name: Indicators(roothide)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/indicators/js.json
 
 Package: com.sini921.kayokolite
-Version: 4.3.3-14
+Version: 4.3.3-15
 Architecture: iphoneos-arm64e
 Maintainer: SINI
 Installed-Size: 3112
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
-Filename: roothide/com.sini921.kayokolite_4.3.3-14_iphoneos-arm64e.deb
-Size: 802806
-MD5sum: a4233e9909c0df9d5f1d31914ac5f676
-SHA1: d3a740b2d5b15fc478a7e5fd80e6dfa345747447
-SHA256: 85a62ccc6e890599293b87956afd428a333cf9f8f3f9ede9d540dfd6dcfe24e2
+Filename: roothide/com.sini921.kayokolite_4.3.3-15_iphoneos-arm64e.deb
+Size: 807510
+MD5sum: 8eeaab48bca17824dcb2308684e1e6b2
+SHA1: b5e394239606b9ffcb441402dbaaa8a860a55f37
+SHA256: cb880d8fc218ce2130a3bd442c5a113310024631bda60cef4775885147818072
 Section: 越狱插件
 Description: 基于82Flex的Kayoko开源项目重新修改编译
 Author: SINI
