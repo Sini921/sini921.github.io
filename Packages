@@ -3373,27 +3373,28 @@ Name: libskittycolor(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/libskittycolor/js.json
 
 Package: local.jibo.batteryicon
-Version: 1.0.14
+Version: 1.0.24
 Architecture: iphoneos-arm64
 Maintainer: 季伯腾
 Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
-Filename: rootless/local.jibo.batteryicon_1.0.14_iphoneos-arm64.deb
-Size: 161256
-MD5sum: 46951fa2f1c6b6318c78f4cad019903d
-SHA1: 5498a9269c58e53c3e7335aff0d9a31f721ddc33
-SHA256: ebf166609b9c09a8f950093a0dfc0c9e0b7ba91094ee59accfb764b6541f1d7e
+Filename: rootless/local.jibo.batteryicon_1.0.24_iphoneos-arm64.deb
+Size: 159900
+MD5sum: af170877fccb597bd6a002bbe653604e
+SHA1: 902809c06685349d6e7f98d913e83f484c1e3f2b
+SHA256: 06f7e2edc1e1d5e89bf25e3dff2d7e857ce73a37e612338343537c55d2739c99
 Section: 越狱插件
-Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
+Description: 季伯电池图标 · 把状态栏电池换成可定制的电量图形（骨形/胶囊/圆角方），图形内直接显示电量百分比
  适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
  .
  功能一览：
- · 状态栏电池替换为左侧双圆头、绿色填充的电量图形，描边跟随系统深浅色（浅色底黑边，深色底白边）
+ · 状态栏电池替换为电量图形，形状（骨形/胶囊/圆角方）、填充颜色（5 套：经典绿、薄荷绿、冰川蓝、琥珀橙、葡萄紫）、描边粗细（3 档）都可选
+ · 描边跟随系统深浅色（浅色底黑边，深色底白边），低电量 ≤20% 自动转红、≤10% 缓慢轻闪
  · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
- · 充电时左侧出现闪电并呼吸闪烁，后面跟百分比，整颗电池在状态栏上前后来回晃动
+ · 充电时左侧出现闪电并呼吸闪烁，填充色同步呼吸，整颗电池在状态栏上前后来回晃动
  · 显示 100% 时停止晃动，闪电保留
  · 不充电时只显示放大一号的百分比，整颗图形完全静止
- · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
- · 设置页可开关图形内百分比、切换系统默认字体、微调百分比上下左右位置、开关充电动画并调节速度，并提供微信赞助码与 QQ 交流群入口
+ · 满电 100% 时图标闪一次高光
+ · 设置页可开关图形内百分比、切换系统默认字体、加数字细描边、步进+输入微调百分比位置、调节字号上限、开关充电动画与呼吸光并调速度、一键恢复默认，并提供微信赞助码与 QQ 交流群入口
  .
  说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
 Author: 季伯腾
@@ -4381,27 +4382,28 @@ Name: ZoomAnimation(roothide)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/zoomanimation/js.json
 
 Package: local.jibo.batteryicon
-Version: 1.0.14
+Version: 1.0.24
 Architecture: iphoneos-arm64e
 Maintainer: 季伯腾
 Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
-Filename: roothide/local.jibo.batteryicon_1.0.14_iphoneos-arm64e.deb
-Size: 161312
-MD5sum: 03630920bcab3dfad1d9b77141f03c6f
-SHA1: 2e2dda4876f1a7626b055337bed05f7d2dc10ac6
-SHA256: 5ecb078f6da5e1bce1fa8407ffcff1cdffe187bbac9c1fd2cbacb7a9e7ed6a90
+Filename: roothide/local.jibo.batteryicon_1.0.24_iphoneos-arm64e.deb
+Size: 159952
+MD5sum: a6e8228c7a118669d483e0854a56b242
+SHA1: 174444e30d1ad0e4afe9488c5c6e855010d72685
+SHA256: 1aac5ebdaa8d0cf5d24a5d05caa3576cba94fd93d991d6f0d84eb55e32e3f300
 Section: 越狱插件
-Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
+Description: 季伯电池图标 · 把状态栏电池换成可定制的电量图形（骨形/胶囊/圆角方），图形内直接显示电量百分比
  适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
  .
  功能一览：
- · 状态栏电池替换为左侧双圆头、绿色填充的电量图形，描边跟随系统深浅色（浅色底黑边，深色底白边）
+ · 状态栏电池替换为电量图形，形状（骨形/胶囊/圆角方）、填充颜色（5 套：经典绿、薄荷绿、冰川蓝、琥珀橙、葡萄紫）、描边粗细（3 档）都可选
+ · 描边跟随系统深浅色（浅色底黑边，深色底白边），低电量 ≤20% 自动转红、≤10% 缓慢轻闪
  · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
- · 充电时左侧出现闪电并呼吸闪烁，后面跟百分比，整颗电池在状态栏上前后来回晃动
+ · 充电时左侧出现闪电并呼吸闪烁，填充色同步呼吸，整颗电池在状态栏上前后来回晃动
  · 显示 100% 时停止晃动，闪电保留
  · 不充电时只显示放大一号的百分比，整颗图形完全静止
- · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
- · 设置页可开关图形内百分比、切换系统默认字体、微调百分比上下左右位置、开关充电动画并调节速度，并提供微信赞助码与 QQ 交流群入口
+ · 满电 100% 时图标闪一次高光
+ · 设置页可开关图形内百分比、切换系统默认字体、加数字细描边、步进+输入微调百分比位置、调节字号上限、开关充电动画与呼吸光并调速度、一键恢复默认，并提供微信赞助码与 QQ 交流群入口
  .
  说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
 Author: 季伯腾
