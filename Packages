@@ -3373,15 +3373,15 @@ Name: libskittycolor(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/libskittycolor/js.json
 
 Package: local.jibo.batteryicon
-Version: 1.0.13
+Version: 1.0.14
 Architecture: iphoneos-arm64
 Maintainer: 季伯腾
 Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
-Filename: rootless/local.jibo.batteryicon_1.0.13_iphoneos-arm64.deb
-Size: 160656
-MD5sum: ab54d79fbad84ed88286b2a6612e59e9
-SHA1: 54af41d15b5908cba871dd31a72d069d2d9735c5
-SHA256: bbdb3463fdf3fc6ef56148e73e2d2a0736a0beda422c2ad4a27424ea1282a5ca
+Filename: rootless/local.jibo.batteryicon_1.0.14_iphoneos-arm64.deb
+Size: 161256
+MD5sum: 46951fa2f1c6b6318c78f4cad019903d
+SHA1: 5498a9269c58e53c3e7335aff0d9a31f721ddc33
+SHA256: ebf166609b9c09a8f950093a0dfc0c9e0b7ba91094ee59accfb764b6541f1d7e
 Section: 越狱插件
 Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
  适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
@@ -3393,7 +3393,7 @@ Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量
  · 显示 100% 时停止晃动，闪电保留
  · 不充电时只显示放大一号的百分比，整颗图形完全静止
  · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
- · 设置页可开关图形内百分比、切换系统默认字体、微调百分比上下左右位置，并提供微信赞助码与 QQ 交流群入口
+ · 设置页可开关图形内百分比、切换系统默认字体、微调百分比上下左右位置、开关充电动画并调节速度，并提供微信赞助码与 QQ 交流群入口
  .
  说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
 Author: 季伯腾
@@ -4381,15 +4381,15 @@ Name: ZoomAnimation(roothide)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/zoomanimation/js.json
 
 Package: local.jibo.batteryicon
-Version: 1.0.13
+Version: 1.0.14
 Architecture: iphoneos-arm64e
 Maintainer: 季伯腾
 Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
-Filename: roothide/local.jibo.batteryicon_1.0.13_iphoneos-arm64e.deb
-Size: 160628
-MD5sum: a61f32a6179227c880efb414e2a89927
-SHA1: 0f2bc5927ec719c9e587aa739d8e8f5639897e31
-SHA256: 6b8f96343d0b049d6fed2ebf82098b3a685478b0febf86a16cf2f2049ff60f40
+Filename: roothide/local.jibo.batteryicon_1.0.14_iphoneos-arm64e.deb
+Size: 161312
+MD5sum: 03630920bcab3dfad1d9b77141f03c6f
+SHA1: 2e2dda4876f1a7626b055337bed05f7d2dc10ac6
+SHA256: 5ecb078f6da5e1bce1fa8407ffcff1cdffe187bbac9c1fd2cbacb7a9e7ed6a90
 Section: 越狱插件
 Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量图形，图形内直接显示电量百分比
  适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
@@ -4401,7 +4401,7 @@ Description: 季伯电池图标 · 把状态栏电池换成双圆头绿色电量
  · 显示 100% 时停止晃动，闪电保留
  · 不充电时只显示放大一号的百分比，整颗图形完全静止
  · 长按电池，在电池下方弹出大号当前电量卡片，3 秒自动收起，点按可关闭
- · 设置页可开关图形内百分比、切换系统默认字体、微调百分比上下左右位置，并提供微信赞助码与 QQ 交流群入口
+ · 设置页可开关图形内百分比、切换系统默认字体、微调百分比上下左右位置、开关充电动画并调节速度，并提供微信赞助码与 QQ 交流群入口
  .
  说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
 Author: 季伯腾
