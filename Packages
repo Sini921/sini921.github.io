@@ -33,16 +33,16 @@ Name: libCSPreferences(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/libcspreferences/js.json
 
 Package: com.jiboteng.weatherclock
-Version: 2.3.5
+Version: 2.3.6
 Architecture: iphoneos-arm64
 Maintainer: 季伯腾
-Installed-Size: 1152
+Installed-Size: 1432
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: rootless/com.jiboteng.weatherclock_2.3.5_iphoneos-arm64.deb
-Size: 236908
-MD5sum: 47cf461020fb0328cc5ecb02750c2260
-SHA1: 77e9c574b9b7eb50a25b16a7aabe456d0096712a
-SHA256: 7d5d7896b52df9bed869a97225ca4abbed53295a62b1a5b5d026d6a661e8b7b6
+Filename: rootless/com.jiboteng.weatherclock_2.3.6_iphoneos-arm64.deb
+Size: 282504
+MD5sum: 93cc98e5df8c7dacc6293f71bb897778
+SHA1: b569f3b36c7ce31179e04acc6ea4bbf6c67f46e2
+SHA256: 12151d0081236284a373f0e6dcf3b1faebcf527ad5575c00bd18858a95f9ba6c
 Section: 越狱插件
 Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
   卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
@@ -3373,21 +3373,21 @@ Name: libskittycolor(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/libskittycolor/js.json
 
 Package: local.jibo.batteryicon
-Version: 1.0.24
+Version: 1.0.28
 Architecture: iphoneos-arm64
 Maintainer: 季伯腾
 Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
-Filename: rootless/local.jibo.batteryicon_1.0.24_iphoneos-arm64.deb
-Size: 159900
-MD5sum: af170877fccb597bd6a002bbe653604e
-SHA1: 902809c06685349d6e7f98d913e83f484c1e3f2b
-SHA256: 06f7e2edc1e1d5e89bf25e3dff2d7e857ce73a37e612338343537c55d2739c99
+Filename: rootless/local.jibo.batteryicon_1.0.28_iphoneos-arm64.deb
+Size: 162000
+MD5sum: ca47d0b6e17e1fe427c2470282bff723
+SHA1: b7973d020e7fe4c70c9ea0cd1036d300ef094e8e
+SHA256: 2f68e660a3b433dab58d74f63fde2bc35e2697a48cde39a3642701a1e3bb5c68
 Section: 越狱插件
-Description: 季伯电池图标 · 把状态栏电池换成可定制的电量图形（骨形/胶囊/圆角方），图形内直接显示电量百分比
+Description: 季伯电池图标 · 把状态栏电池换成可定制的电量图形（骨形/胶囊/圆角方/心形/糖果/火麒麟 AK47/雷神 M4A1/幻神 M200/手枪·沙鹰/军铲），图形内直接显示电量百分比
  适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
  .
  功能一览：
- · 状态栏电池替换为电量图形，形状（骨形/胶囊/圆角方）、填充颜色（5 套：经典绿、薄荷绿、冰川蓝、琥珀橙、葡萄紫）、描边粗细（3 档）都可选
+ · 状态栏电池替换为电量图形，形状（骨形/胶囊/圆角方/心形/糖果，外加穿越火线五款装备：火麒麟 AK47 红、雷神 M4A1 蓝、幻神 M200 金、手枪·沙鹰 钢、军铲 铜）、填充颜色（5 套：经典绿、薄荷绿、冰川蓝、琥珀橙、葡萄紫）、描边粗细（3 档）都可选
  · 描边跟随系统深浅色（浅色底黑边，深色底白边），低电量 ≤20% 自动转红、≤10% 缓慢轻闪
  · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
  · 充电时左侧出现闪电并呼吸闪烁，填充色同步呼吸，整颗电池在状态栏上前后来回晃动
@@ -3418,16 +3418,16 @@ Name: uncar(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/uncar/js.json
 
 Package: com.jiboteng.weatherclock
-Version: 2.3.5
+Version: 2.3.6
 Architecture: iphoneos-arm64e
 Maintainer: 季伯腾
-Installed-Size: 1152
+Installed-Size: 1432
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: roothide/com.jiboteng.weatherclock_2.3.5_iphoneos-arm64e.deb
-Size: 236412
-MD5sum: b7a767038c079936d97e91555d62baf2
-SHA1: fc80848c48b029f55c1615a08b4041330ffddd8a
-SHA256: 3a74db68a1e6502fc94620fcf29cf2728d0aee008043795169e19bdc562a0070
+Filename: roothide/com.jiboteng.weatherclock_2.3.6_iphoneos-arm64e.deb
+Size: 283464
+MD5sum: f3150fffe0e6c79ec92e021c2c2361ec
+SHA1: 3d77628ff0156245844f1a66a42b35bed65844e8
+SHA256: 50aa9ce3261a754089e8beb42d76d96d68b194601abdf23027422a83f135ce54
 Section: 越狱插件
 Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
   卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
@@ -4382,21 +4382,21 @@ Name: ZoomAnimation(roothide)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/zoomanimation/js.json
 
 Package: local.jibo.batteryicon
-Version: 1.0.24
+Version: 1.0.28
 Architecture: iphoneos-arm64e
 Maintainer: 季伯腾
 Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
-Filename: roothide/local.jibo.batteryicon_1.0.24_iphoneos-arm64e.deb
-Size: 159952
-MD5sum: a6e8228c7a118669d483e0854a56b242
-SHA1: 174444e30d1ad0e4afe9488c5c6e855010d72685
-SHA256: 1aac5ebdaa8d0cf5d24a5d05caa3576cba94fd93d991d6f0d84eb55e32e3f300
+Filename: roothide/local.jibo.batteryicon_1.0.28_iphoneos-arm64e.deb
+Size: 161960
+MD5sum: 992ed8e90d71d9046eb5083446abe17b
+SHA1: 25af3bcc80251d93fd5267278bdcdc3890b074cd
+SHA256: 51af914b1c99fef3a337326a682a9441fe527a0b8910f3223f8696c505a24511
 Section: 越狱插件
-Description: 季伯电池图标 · 把状态栏电池换成可定制的电量图形（骨形/胶囊/圆角方），图形内直接显示电量百分比
+Description: 季伯电池图标 · 把状态栏电池换成可定制的电量图形（骨形/胶囊/圆角方/心形/糖果/火麒麟 AK47/雷神 M4A1/幻神 M200/手枪·沙鹰/军铲），图形内直接显示电量百分比
  适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
  .
  功能一览：
- · 状态栏电池替换为电量图形，形状（骨形/胶囊/圆角方）、填充颜色（5 套：经典绿、薄荷绿、冰川蓝、琥珀橙、葡萄紫）、描边粗细（3 档）都可选
+ · 状态栏电池替换为电量图形，形状（骨形/胶囊/圆角方/心形/糖果，外加穿越火线五款装备：火麒麟 AK47 红、雷神 M4A1 蓝、幻神 M200 金、手枪·沙鹰 钢、军铲 铜）、填充颜色（5 套：经典绿、薄荷绿、冰川蓝、琥珀橙、葡萄紫）、描边粗细（3 档）都可选
  · 描边跟随系统深浅色（浅色底黑边，深色底白边），低电量 ≤20% 自动转红、≤10% 缓慢轻闪
  · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
  · 充电时左侧出现闪电并呼吸闪烁，填充色同步呼吸，整颗电池在状态栏上前后来回晃动

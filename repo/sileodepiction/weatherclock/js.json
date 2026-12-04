@@ -61,12 +61,12 @@
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "2.3.5",
+                    "text": "2.3.6",
                     "title": "版本"
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "2026年12月03日",
+                    "text": "2026年12月05日",
                     "title": "更新日期"
                 },
                 {
@@ -85,6 +85,14 @@
                     "action": "https://t.me/jibozhijia",
                     "openExternal": 1,
                     "class": "DepictionButtonView"
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "markdown": "#### 版本: 2.3.6\n- 卡片质感：大圆角 30、渐变镜面描边、内环、底部内阴影、半透明雾面玻璃\n- 液态流光：斜向光带扫过，3 秒一轮\n- 日出日落：接入国内天气源\n- 闹钟：递归扫描系统数据，卡片上显示下次闹钟\n- 音乐条：歌名、歌词扫光、专辑图转圈、节奏动画\n- 亮度、音量：卡片上直接拖动\n- 状态行：低电量、热点提示\n- 存储、内存：剩余空间一行\n- 多城市轮播、双击刷新天气、自动收起\n- 节气：农历行补节气名",
+                    "useSpacing": true,
+                    "class": "DepictionMarkdownView"
                 },
                 {
                     "class": "DepictionSeparatorView"
