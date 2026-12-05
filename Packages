@@ -32,6 +32,23 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/yilai.png
 Name: libCSPreferences(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/libcspreferences/js.json
 
+Package: com.jiboteng.bordermarquee
+Version: 0.4.16-test
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 548
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: rootless/com.jiboteng.bordermarquee_0.4.16-test_iphoneos-arm64.deb
+Size: 134092
+MD5sum: a92be87f3167c0222bd95d3b6f1586a0
+SHA1: ced52415ef0443414ff85a2957cbbade3a054106
+SHA256: 703dd8a299ab39bcf0690a7b7451071a8510bc9e285e4a68019795a210d14908
+Section: 越狱插件
+Description: 屏幕内边缘四周跑马灯带，圆角跟随屏幕曲率；13 种灯效：彩色渐变 / 呼吸 / 追光流星 / 霓虹 / 氛围 / 爆闪 / 流水 / 屏幕流水灯 / 常亮静止 / 七彩呼吸 / 七彩爆闪 / 七彩渐变 / 七彩追光流星，流水支持全彩 / 暖色 / 冷色 / 荧光配色，七彩模式七色自动切换；可调快慢、灯条长短、宽度、光点与间隙、离边距离、顶部避让、光晕、方向、整体缩放、圆角、呼吸频率、亮度倍率、预设色与 RGB 自定义色。触发场景：常亮 / 仅充电 / 通知提醒；通知专用色、仅主屏 / 仅锁屏、夜间定时熄灭或降亮微光、低电量红闪、全屏 App 自动隐藏、灵动岛避让。设置页预览随模式刷新，按模式条件显隐，可恢复默认。覆盖层不拦截触控，CAAnimation 低功耗渲染。适配 iOS 15.0–17.3.1，rootless / roothide 双架构。
+Icon: https://sini921.github.io/repo/sileodepiction/icon/bordermarquee.png
+Name: 季伯灯(rootless)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/bordermarquee/js.json
+
 Package: com.jiboteng.weatherclock
 Version: 2.3.6
 Architecture: iphoneos-arm64
@@ -3416,6 +3433,23 @@ Author: Elias Limneos <limneoselias@gmail.com>
 Icon: https://sini921.github.io/repo/sileodepiction/icon/yilai.png
 Name: uncar(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/uncar/js.json
+
+Package: com.jiboteng.bordermarquee
+Version: 0.4.16-test
+Architecture: iphoneos-arm64e
+Maintainer: 季伯腾
+Installed-Size: 548
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: roothide/com.jiboteng.bordermarquee_0.4.16-test_iphoneos-arm64e.deb
+Size: 134068
+MD5sum: 9fc726f6960f7a0dd2332e8bd7e23510
+SHA1: 7335d8859bb61e6295cc8788a3d3ee2623ed15dd
+SHA256: 0dfc2064ee6e29c183c8f002c83633f8ddf47a71314bae5e4c4b70333fbdf773
+Section: 越狱插件
+Description: 屏幕内边缘四周跑马灯带，圆角跟随屏幕曲率；13 种灯效：彩色渐变 / 呼吸 / 追光流星 / 霓虹 / 氛围 / 爆闪 / 流水 / 屏幕流水灯 / 常亮静止 / 七彩呼吸 / 七彩爆闪 / 七彩渐变 / 七彩追光流星，流水支持全彩 / 暖色 / 冷色 / 荧光配色，七彩模式七色自动切换；可调快慢、灯条长短、宽度、光点与间隙、离边距离、顶部避让、光晕、方向、整体缩放、圆角、呼吸频率、亮度倍率、预设色与 RGB 自定义色。触发场景：常亮 / 仅充电 / 通知提醒；通知专用色、仅主屏 / 仅锁屏、夜间定时熄灭或降亮微光、低电量红闪、全屏 App 自动隐藏、灵动岛避让。设置页预览随模式刷新，按模式条件显隐，可恢复默认。覆盖层不拦截触控，CAAnimation 低功耗渲染。适配 iOS 15.0–17.3.1，rootless / roothide 双架构。
+Icon: https://sini921.github.io/repo/sileodepiction/icon/bordermarquee.png
+Name: 季伯灯(roothide)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/bordermarquee/js.json
 
 Package: com.jiboteng.weatherclock
 Version: 2.3.6
