@@ -49,6 +49,24 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/bordermarquee.png
 Name: 季伯灯(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/bordermarquee/js.json
 
+Package: com.jiboteng.jiboyetai
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 8032
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Filename: rootless/com.jiboteng.jiboyetai_2.0_iphoneos-arm64.deb
+Size: 3217240
+MD5sum: cbd8270faf39f40f4f1073293b6b5300
+SHA1: cc020ef72894ddba1580e116460036c96c2ab0ed
+SHA256: c694a665d1902fc7c9fa447a733a392c3f142fd5ba929ebf070ec483db95d239
+Section: 越狱插件
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Author: winaviation-tweaks—季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
+Name: 季伯液态 ios 27(rootless)
+
 Package: com.jiboteng.weatherclock
 Version: 2.3.7
 Architecture: iphoneos-arm64
@@ -3450,6 +3468,24 @@ Description: 屏幕内边缘四周跑马灯带，圆角跟随屏幕曲率；13 �
 Icon: https://sini921.github.io/repo/sileodepiction/icon/bordermarquee.png
 Name: 季伯灯(roothide)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/bordermarquee/js.json
+
+Package: com.jiboteng.jiboyetai
+Version: 2.0
+Architecture: iphoneos-arm64e
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 8016
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Filename: roothide/com.jiboteng.jiboyetai_2.0_iphoneos-arm64e.deb
+Size: 3224452
+MD5sum: 23a0ca46020c2c3e46479672f2682525
+SHA1: a78ced0367aa14beea8dc566102ea635241a1035
+SHA256: e173d1f715483a359d425d259f04d28da16d63fe05431ec68b1ceaa2dbcb63c3
+Section: 越狱插件
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Author: winaviation-tweaks—季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
+Name: 季伯液态 ios 27(roothide)
 
 Package: com.jiboteng.weatherclock
 Version: 2.3.7
