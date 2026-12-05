@@ -50,16 +50,16 @@ Name: 季伯灯(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/bordermarquee/js.json
 
 Package: com.jiboteng.weatherclock
-Version: 2.3.6
+Version: 2.3.7
 Architecture: iphoneos-arm64
 Maintainer: 季伯腾
-Installed-Size: 1432
+Installed-Size: 1452
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: rootless/com.jiboteng.weatherclock_2.3.6_iphoneos-arm64.deb
-Size: 282504
-MD5sum: 93cc98e5df8c7dacc6293f71bb897778
-SHA1: b569f3b36c7ce31179e04acc6ea4bbf6c67f46e2
-SHA256: 12151d0081236284a373f0e6dcf3b1faebcf527ad5575c00bd18858a95f9ba6c
+Filename: rootless/com.jiboteng.weatherclock_2.3.7_iphoneos-arm64.deb
+Size: 287684
+MD5sum: a9771b86e0dece10e0b027a49241dda8
+SHA1: a2f864908205ead5d2b6999e1927ad848112e75d
+SHA256: 237c33d787db95e86bb75eb48b73ff56f8d9421e115b5d176ed639b485f39429
 Section: 越狱插件
 Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
   卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
@@ -3452,16 +3452,16 @@ Name: 季伯灯(roothide)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/bordermarquee/js.json
 
 Package: com.jiboteng.weatherclock
-Version: 2.3.6
+Version: 2.3.7
 Architecture: iphoneos-arm64e
 Maintainer: 季伯腾
-Installed-Size: 1432
+Installed-Size: 1452
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: roothide/com.jiboteng.weatherclock_2.3.6_iphoneos-arm64e.deb
-Size: 283464
-MD5sum: f3150fffe0e6c79ec92e021c2c2361ec
-SHA1: 3d77628ff0156245844f1a66a42b35bed65844e8
-SHA256: 50aa9ce3261a754089e8beb42d76d96d68b194601abdf23027422a83f135ce54
+Filename: roothide/com.jiboteng.weatherclock_2.3.7_iphoneos-arm64e.deb
+Size: 288300
+MD5sum: 18cec8c1499ddc9896e508bff0d76a75
+SHA1: c652fbeeaffeec50939e0bc5b68098a972f569f4
+SHA256: fdcadf32defaabc3f9c05dae7eab09c1c9d077b75e7de02ab223d9686e15671f
 Section: 越狱插件
 Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
   卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
