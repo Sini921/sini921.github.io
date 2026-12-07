@@ -65,12 +65,12 @@
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "2.3.7",
+                    "text": "2.3.8",
                     "title": "版本"
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "2026年12月05日",
+                    "text": "2026年12月07日",
                     "title": "更新日期"
                 },
                 {
@@ -89,6 +89,14 @@
                     "action": "https://t.me/jibozhijia",
                     "openExternal": 1,
                     "class": "DepictionButtonView"
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "markdown": "#### 版本: 2.3.8\n- 新增呼出动画效果\n- 新增排列可自由编辑\n- 修复流光显示一半问题\n- 增加天气自定义添加城市多轮换自定义秒数轮换\n- 修复同一个地区天气显示错误问题\n- 增加卡片可选字体\n- 增加顶部充电呼吸灯",
+                    "useSpacing": true,
+                    "class": "DepictionMarkdownView"
                 },
                 {
                     "class": "DepictionSeparatorView"

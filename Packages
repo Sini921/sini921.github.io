@@ -94,6 +94,33 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
 Name: 时间卡片(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
 
+Package: com.jiboteng.weatherclock
+Version: 2.3.8
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 1628
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: rootless/com.jiboteng.weatherclock_2.3.8_iphoneos-arm64.deb
+Size: 316052
+MD5sum: b5a2d04b4f5eab2e208cbdfd3dc756d9
+SHA1: 52d254d1d03126bb84fa98eef6d0351d8cf5b767
+SHA256: 42764149ec45322fd0d4e756cf49e131d44719dcba7b27b3fb50a1ca7ed7163d
+Section: 越狱插件
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+Name: 时间卡片(rootless)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+
 Package: com.lclrc.hammerit
 Version: 1.7.1
 Architecture: iphoneos-arm64
@@ -3499,6 +3526,33 @@ Size: 288300
 MD5sum: 18cec8c1499ddc9896e508bff0d76a75
 SHA1: c652fbeeaffeec50939e0bc5b68098a972f569f4
 SHA256: fdcadf32defaabc3f9c05dae7eab09c1c9d077b75e7de02ab223d9686e15671f
+Section: 越狱插件
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+Name: 时间卡片(roothide)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+
+Package: com.jiboteng.weatherclock
+Version: 2.3.8
+Architecture: iphoneos-arm64e
+Maintainer: 季伯腾
+Installed-Size: 1628
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: roothide/com.jiboteng.weatherclock_2.3.8_iphoneos-arm64e.deb
+Size: 316648
+MD5sum: 18681505b695724f72ba51bd7111f9f7
+SHA1: 61cc4114e657b9b26ef32c9afce361c5af4cdcb0
+SHA256: c5fdedd8fab0cd128405327613cfaba4ca082a2a2d5fcf26067a7a55a3094ce9
 Section: 越狱插件
 Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
   卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
