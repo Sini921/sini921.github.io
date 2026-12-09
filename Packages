@@ -3435,34 +3435,25 @@ Name: libskittycolor(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/libskittycolor/js.json
 
 Package: local.jibo.batteryicon
-Version: 1.0.30
+Version: 1.0.33
 Architecture: iphoneos-arm64
 Maintainer: 季伯腾
 Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
-Filename: rootless/local.jibo.batteryicon_1.0.30_iphoneos-arm64.deb
-Size: 179812
-MD5sum: 0fe2e7dca338d46cfcd1ac0368f13078
-SHA1: 0e95349190655790ba4a7567acdf8e67bcc71be0
-SHA256: 3731e049cf13342b22cb3aa98f941581461a427b4f8969e16eda093b564a0a0b
+Filename: rootless/local.jibo.batteryicon_1.0.33_iphoneos-arm64.deb
+Size: 453720
+MD5sum: 51cf392323f1721ad71804a23f2edfbb
+SHA1: 32e986c1a4cd03baf414895a648f22bd3baf7506
+SHA256: cb7dc7bd25b4051e6be855b3cf903318177dcd6cdf1e2111504781a6aaec6349
 Section: 越狱插件
-Description: 季伯电池图标 · 把状态栏电池换成可定制的电量图形（骨形/胶囊/圆角方/心形/糖果/火麒麟 AK47/雷神 M4A1/幻神 M200/手枪·沙鹰/军铲），图形内直接显示电量百分比
- 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（35 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画）；
+ 信号图标（25 款主题、单卡 / 双卡手动单选并直接控制状态栏、信号大小 0.80–1.30 缩放）。
+ WiFi 图标与蜂窝图标将在后续版本开放。
  .
- 功能一览：
- · 状态栏电池替换为电量图形，形状（骨形/胶囊/圆角方/心形/糖果，外加穿越火线五款装备：火麒麟 AK47 红、雷神 M4A1 蓝、幻神 M200 金、手枪·沙鹰 钢、军铲 铜）、填充颜色（5 套：经典绿、薄荷绿、冰川蓝、琥珀橙、葡萄紫）、描边粗细（3 档）都可选
- · 描边跟随系统深浅色（浅色底黑边，深色底白边），低电量 ≤20% 自动转红、≤10% 缓慢轻闪
- · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
- · 充电时左侧出现闪电并呼吸闪烁，填充色同步呼吸，整颗电池在状态栏上前后来回晃动
- · 显示 100% 时停止晃动，闪电保留
- · 不充电时只显示放大一号的百分比，整颗图形完全静止
- · 满电 100% 时图标闪一次高光
- · 设置页可开关图形内百分比、切换系统默认字体、加数字细描边、步进+输入微调百分比位置、调节字号上限、开关充电动画与呼吸光并调速度、一键恢复默认，并提供微信赞助码与 QQ 交流群入口
- .
- 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
 Author: 季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
-Name: 季伯电池图标(rootless)
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/batteryicon/js.json
+Name: 季伯状态栏(rootless)
 
 Package: uncar
 Version: 0.0.1-6
@@ -4507,32 +4498,23 @@ Name: ZoomAnimation(roothide)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/zoomanimation/js.json
 
 Package: local.jibo.batteryicon
-Version: 1.0.30
+Version: 1.0.33
 Architecture: iphoneos-arm64e
 Maintainer: 季伯腾
 Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
-Filename: roothide/local.jibo.batteryicon_1.0.30_iphoneos-arm64e.deb
-Size: 179860
-MD5sum: e309b8a8302a73a6ed654e7c3bda0dd3
-SHA1: 1dd8657d671ef3d8438205266b587edb60cd9601
-SHA256: 6be45d603e89ec42b7b175ec147f518bc58cdce38cae9e2fb6a9148bddbe57c2
+Filename: roothide/local.jibo.batteryicon_1.0.33_iphoneos-arm64e.deb
+Size: 453720
+MD5sum: d3853ab03ae7d6b4c57552629ee27784
+SHA1: 4bd37136414b315b54abf8158e1c5fae49b8d71b
+SHA256: cae35388789ced461c93c1870d8584735c526c379b89235c8475187ac7437ea3
 Section: 越狱插件
-Description: 季伯电池图标 · 把状态栏电池换成可定制的电量图形（骨形/胶囊/圆角方/心形/糖果/火麒麟 AK47/雷神 M4A1/幻神 M200/手枪·沙鹰/军铲），图形内直接显示电量百分比
- 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（35 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画）；
+ 信号图标（25 款主题、单卡 / 双卡手动单选并直接控制状态栏、信号大小 0.80–1.30 缩放）。
+ WiFi 图标与蜂窝图标将在后续版本开放。
  .
- 功能一览：
- · 状态栏电池替换为电量图形，形状（骨形/胶囊/圆角方/心形/糖果，外加穿越火线五款装备：火麒麟 AK47 红、雷神 M4A1 蓝、幻神 M200 金、手枪·沙鹰 钢、军铲 铜）、填充颜色（5 套：经典绿、薄荷绿、冰川蓝、琥珀橙、葡萄紫）、描边粗细（3 档）都可选
- · 描边跟随系统深浅色（浅色底黑边，深色底白边），低电量 ≤20% 自动转红、≤10% 缓慢轻闪
- · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
- · 充电时左侧出现闪电并呼吸闪烁，填充色同步呼吸，整颗电池在状态栏上前后来回晃动
- · 显示 100% 时停止晃动，闪电保留
- · 不充电时只显示放大一号的百分比，整颗图形完全静止
- · 满电 100% 时图标闪一次高光
- · 设置页可开关图形内百分比、切换系统默认字体、加数字细描边、步进+输入微调百分比位置、调节字号上限、开关充电动画与呼吸光并调速度、一键恢复默认，并提供微信赞助码与 QQ 交流群入口
- .
- 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
 Author: 季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
-Name: 季伯电池图标(roothide)
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/batteryicon/js.json
+Name: 季伯状态栏(roothide)
 
