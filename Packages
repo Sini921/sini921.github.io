@@ -3188,13 +3188,13 @@ Package: com.sini921.kayokolite
 Version: 4.3.3-19
 Architecture: iphoneos-arm64
 Maintainer: SINI
-Installed-Size: 3152
+Installed-Size: 3144
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
 Filename: rootless/com.sini921.kayokolite_4.3.3-19_iphoneos-arm64.deb
-Size: 811522
-MD5sum: 10a32756facc93b1a774266604e28eee
-SHA1: f4e0381fe1749f6079aa7ee30fcf49a9c8e7be0b
-SHA256: a6658336cba2c785475b4331178d75b8e350dc5a4f5cbe41ffdb234508768633
+Size: 815168
+MD5sum: 3ca12ca00aa65dc350ab958da882cffd
+SHA1: a57b3adedb42b07e421cb88a2c6130b45fe61293
+SHA256: c67b8a4a12f38244e063f4e325c17d72c6508dc23e1fb2d4ba33ae5152086563
 Section: 越狱插件
 Description: 基于82Flex的Kayoko开源项目重新修改编译
 Author: SINI
@@ -4286,13 +4286,13 @@ Package: com.sini921.kayokolite
 Version: 4.3.3-19
 Architecture: iphoneos-arm64e
 Maintainer: SINI
-Installed-Size: 3136
+Installed-Size: 3128
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
 Filename: roothide/com.sini921.kayokolite_4.3.3-19_iphoneos-arm64e.deb
-Size: 807218
-MD5sum: eb27179890c2d89fa290c7657357f086
-SHA1: fd7f5c365b0b6cce6b83efb75558e959cc89b1b3
-SHA256: ce1b5043ec512121512b4626c1951dc28b880eacbce85f468325683376d68680
+Size: 808786
+MD5sum: ddc3aaa4be7d8d9e1de57bb566d62511
+SHA1: 8196b8fbbf678efe209a4a9f81c9411c8eafdceb
+SHA256: 1e6372af6d7c9140998da8f3de9b4a2f7a71c95247d1bb3012133e59b6cca279
 Section: 越狱插件
 Description: 基于82Flex的Kayoko开源项目重新修改编译
 Author: SINI
