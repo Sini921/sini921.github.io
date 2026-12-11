@@ -3345,6 +3345,24 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/quickappskill.png
 Name: QuickAppsKill(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/quickappskill/js.json
 
+Package: com.sini921.randommagic
+Version: 0.0.1-1
+Architecture: iphoneos-arm64
+Maintainer: SINI
+Installed-Size: 532
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: rootless/com.sini921.randommagic_0.0.1-1_iphoneos-arm64.deb
+Size: 84212
+MD5sum: dd81922b223e4cb0a2af11ddf00dfe58
+SHA1: 36c6f69bb28f9a7f7e8edcfe8a5dcf4c6f575d76
+SHA256: 996867d62bc70038c18deb508a879755bf3ed36492ace2820d245a2caabf67bf
+Section: 越狱插件
+Description: 在桌面上随机挑一个APP图标随机干一件坏事
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/com.sini921.randommagic.png
+Name: RandomMagic(rootless)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/com.sini921.randommagic/js.json
+
 Package: com.sini921.removequickactionsbutton
 Version: 0.0.1
 Architecture: iphoneos-arm64
@@ -4424,6 +4442,24 @@ Author: SINI
 Icon: https://sini921.github.io/repo/sileodepiction/icon/quickappskill.png
 Name: QuickAppsKill(roothide)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/quickappskill/js.json
+
+Package: com.sini921.randommagic
+Version: 0.0.1-1
+Architecture: iphoneos-arm64e
+Maintainer: SINI
+Installed-Size: 532
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: roothide/com.sini921.randommagic_0.0.1-1_iphoneos-arm64e.deb
+Size: 82058
+MD5sum: 20a02f402eafdda12247eeabd01f2042
+SHA1: 4c9c778d962a2bb458d9fb386768232fc75c8e23
+SHA256: 942ab328cd929b2393d512e9e4fc373f1405ca213d1dbfb27057262fede5e3f5
+Section: 越狱插件
+Description: 在桌面上随机挑一个APP图标随机干一件坏事
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/com.sini921.randommagic.png
+Name: RandomMagic(roothide)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/com.sini921.randommagic/js.json
 
 Package: com.sini921.removequickactionsbutton
 Version: 0.0.1
