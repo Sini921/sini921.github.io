@@ -3352,16 +3352,16 @@ Maintainer: SINI
 Installed-Size: 532
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Filename: rootless/com.sini921.randommagic_0.0.1-1_iphoneos-arm64.deb
-Size: 84212
-MD5sum: dd81922b223e4cb0a2af11ddf00dfe58
-SHA1: 36c6f69bb28f9a7f7e8edcfe8a5dcf4c6f575d76
-SHA256: 996867d62bc70038c18deb508a879755bf3ed36492ace2820d245a2caabf67bf
+Size: 84002
+MD5sum: 5085ae39ffa85053a6c8028a586e6fa9
+SHA1: 5b426cf6e5de962b211af77c3e8e19f204e6411e
+SHA256: 599ed6d0c5565efea11dee7b4f7327e2ac400a3c1e3d79fd8ef2ed796f328860
 Section: 越狱插件
 Description: 在桌面上随机挑一个APP图标随机干一件坏事
 Author: SINI
-Icon: https://sini921.github.io/repo/sileodepiction/icon/com.sini921.randommagic.png
+Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
 Name: RandomMagic(rootless)
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/com.sini921.randommagic/js.json
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/randommagic/js.json
 
 Package: com.sini921.removequickactionsbutton
 Version: 0.0.1
@@ -4447,19 +4447,19 @@ Package: com.sini921.randommagic
 Version: 0.0.1-1
 Architecture: iphoneos-arm64e
 Maintainer: SINI
-Installed-Size: 532
+Installed-Size: 540
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Filename: roothide/com.sini921.randommagic_0.0.1-1_iphoneos-arm64e.deb
-Size: 82058
-MD5sum: 20a02f402eafdda12247eeabd01f2042
-SHA1: 4c9c778d962a2bb458d9fb386768232fc75c8e23
-SHA256: 942ab328cd929b2393d512e9e4fc373f1405ca213d1dbfb27057262fede5e3f5
+Size: 83072
+MD5sum: 6cc650ea9e81a0d2c8eb141d0a118180
+SHA1: 963ca7cd742e9e698a94fbcf1d803d782aeb164f
+SHA256: 66a305cfa7eb73cf25de6952d42b1b5f17f11ab61447deabb4f60fa2b9759159
 Section: 越狱插件
 Description: 在桌面上随机挑一个APP图标随机干一件坏事
 Author: SINI
-Icon: https://sini921.github.io/repo/sileodepiction/icon/com.sini921.randommagic.png
+Icon: https://sini921.github.io/repo/sileodepiction/icon/randommagic.png
 Name: RandomMagic(roothide)
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/com.sini921.randommagic/js.json
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/randommagic/js.json
 
 Package: com.sini921.removequickactionsbutton
 Version: 0.0.1
