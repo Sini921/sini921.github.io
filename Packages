@@ -3352,10 +3352,10 @@ Maintainer: SINI
 Installed-Size: 532
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Filename: rootless/com.sini921.randommagic_0.0.1-3_iphoneos-arm64.deb
-Size: 83280
-MD5sum: 9616ca031d079ea9ac20409e790531b3
-SHA1: b28560ae75f6c0201d458d660da8d8c1719d05d4
-SHA256: 9f4e0630d3ae90fa3afedb31dbfd178dde2dca154a4de7f0b54539ae37df8467
+Size: 84106
+MD5sum: e7c3d00c5dc0c8e3bb97a96943630738
+SHA1: 4e96f81bd5fe46f2cf03e7e6dbddcc987a380610
+SHA256: 8eb88dd8df9ef9884fd0c96922b6b077f468af4da4ad472054908eb3cae8b8d9
 Section: 越狱插件
 Description: 在桌面上随机挑一个APP图标随机干一件坏事
 Author: SINI
@@ -4450,10 +4450,10 @@ Maintainer: SINI
 Installed-Size: 532
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Filename: roothide/com.sini921.randommagic_0.0.1-3_iphoneos-arm64e.deb
-Size: 82992
-MD5sum: d5966aaa620e51b15aabd6152d68cd0d
-SHA1: 7fc58ddf0e5fd56395d0334148f799132704a13b
-SHA256: 27158134ab971a7d7af26b8ca2687dc35db1bd50a738dc0ad14e6e145802e1d4
+Size: 83046
+MD5sum: 3895a1b84fccdcd02975ea0f6599d3e3
+SHA1: 7895dc438ea44a4afc1a19fce513716ece959194
+SHA256: f599ac27a3cf0d9b0cced5b6d541ca84c383022ae64450a0f60e2e758ef530c0
 Section: 越狱插件
 Description: 在桌面上随机挑一个APP图标随机干一件坏事
 Author: SINI
