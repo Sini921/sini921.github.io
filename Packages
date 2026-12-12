@@ -1861,24 +1861,6 @@ Author: Netskao
 Icon: https://sini921.github.io/repo/sileodepiction/icon/qq.png
 Name: QQNotiAvatar(rootless)
 
-Package: com.sini.randomiconsflip
-Version: 0.3-20
-Architecture: iphoneos-arm64
-Maintainer: 来了老弟
-Depends: mobilesubstrate, firmware (>= 4.0)
-Filename: rootless/com.sini.randomiconsflip_0.3-20_iphoneos-arm64.deb
-Size: 12072
-MD5sum: b03241149c3034179ef529bd84ef74fa
-SHA1: e7ec4ba8314235a832b6c3f3413953d1ee70cd0b
-SHA256: d0c224ae0104bd54e74bbf797f3af74aa851eff971bbd5e82de53cb9962ff59b
-Section: 越狱插件
-Description: 图标瞎季伯转
-Author: Elias Limneos
-Icon: https://sini921.github.io/repo/sileodepiction/icon/sileopink.png
-Name: Random Icon(rootless)
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/randomiconsflip/js.json
-Sponsor: 来了老弟
-
 Package: com.sini.recordanywhere
 Version: 1.1.0
 Architecture: iphoneos-arm64
