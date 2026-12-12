@@ -3346,16 +3346,16 @@ Name: QuickAppsKill(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/quickappskill/js.json
 
 Package: com.sini921.randommagic
-Version: 0.0.1-1
+Version: 0.0.1-2
 Architecture: iphoneos-arm64
 Maintainer: SINI
 Installed-Size: 532
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: rootless/com.sini921.randommagic_0.0.1-1_iphoneos-arm64.deb
-Size: 84002
-MD5sum: 5085ae39ffa85053a6c8028a586e6fa9
-SHA1: 5b426cf6e5de962b211af77c3e8e19f204e6411e
-SHA256: 599ed6d0c5565efea11dee7b4f7327e2ac400a3c1e3d79fd8ef2ed796f328860
+Filename: rootless/com.sini921.randommagic_0.0.1-2_iphoneos-arm64.deb
+Size: 84066
+MD5sum: 0562a2e4f5238ef91b0ce6c2e55969f1
+SHA1: 1c29f452e5d0d6a66247cf38288d09b14d111d8d
+SHA256: 776e839ae7d21bc4181f6cd9ab21846a60c136d5e4fb98c861600784bbf9d094
 Section: 越狱插件
 Description: 在桌面上随机挑一个APP图标随机干一件坏事
 Author: SINI
@@ -4444,16 +4444,16 @@ Name: QuickAppsKill(roothide)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/quickappskill/js.json
 
 Package: com.sini921.randommagic
-Version: 0.0.1-1
+Version: 0.0.1-2
 Architecture: iphoneos-arm64e
 Maintainer: SINI
-Installed-Size: 540
+Installed-Size: 532
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: roothide/com.sini921.randommagic_0.0.1-1_iphoneos-arm64e.deb
-Size: 83072
-MD5sum: 6cc650ea9e81a0d2c8eb141d0a118180
-SHA1: 963ca7cd742e9e698a94fbcf1d803d782aeb164f
-SHA256: 66a305cfa7eb73cf25de6952d42b1b5f17f11ab61447deabb4f60fa2b9759159
+Filename: roothide/com.sini921.randommagic_0.0.1-2_iphoneos-arm64e.deb
+Size: 83064
+MD5sum: 527efb71d996f98db98586a404bf8208
+SHA1: 6c5439cc08edbd564aecd9244378ff0eac883439
+SHA256: 29b588c4bedb1206f7fcc550c6e5073b54f8af9cd9489cd75dd2a8bbe1d2264c
 Section: 越狱插件
 Description: 在桌面上随机挑一个APP图标随机干一件坏事
 Author: SINI
