@@ -67,6 +67,51 @@ Author: winaviation-tweaks—季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
 Name: 季伯液态 ios 27(rootless)
 
+Package: com.jiboteng.prefsorganizer
+Version: 2.0.3
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 576
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: rootless/com.jiboteng.prefsorganizer_2.0.3_iphoneos-arm64.deb
+Size: 100616
+MD5sum: 3afed78e6abe48e4afc4a7bd0e625bfe
+SHA1: 83f052c29d9428966ecebf26b4684f1ba4c1331e
+SHA256: 51c1e002df86ba46e4f0b037a274fba05728c50cf3e84b7398223c25a9b3aa8a
+Section: 越狱插件
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页账户/个人资料模块下方的插件归类入口，支持常用收藏、拖动排序、自定义插件名称和图标，以及首页入口改名、换图标和隐藏图标。适用于 iOS 15.0–17.3.1 的无根与隐根环境。保留系统原有行数与索引，在显示层隐藏已归类插件入口；复用原生入口打开插件，不在归类页重复解析面板。
+Author: 季伯腾
+Name: 季伯归类
+
+Package: com.jiboteng.weatherclock
+Version: 2.3.14
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 1852
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: rootless/com.jiboteng.weatherclock_2.3.14_iphoneos-arm64.deb
+Size: 355832
+MD5sum: ebbf97fcc891d823271c965c80d56c36
+SHA1: f3444afe1248225c8efeb4e74dd0509a67d65d29
+SHA256: e4808b8a7d0a0f0dde96364fac621df4eacb5232c8efcb196c960224102863d6
+Section: 越狱插件
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+Name: 时间卡片
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+
 Package: com.jiboteng.weatherclock
 Version: 2.3.7
 Architecture: iphoneos-arm64
@@ -3455,6 +3500,29 @@ Author: 季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
 Name: 季伯状态栏(rootless)
 
+Package: local.jibo.batteryicon
+Version: 1.0.48
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Filename: rootless/local.jibo.batteryicon_1.0.48_iphoneos-arm64.deb
+Size: 2069200
+MD5sum: f37e166ffa321e5e8091758b71352eb7
+SHA1: be83ddabd6ce7e7dcbc2b2bb37e370a55f93ade8
+SHA256: 9486a133303d917af553e196097750854677f02a45daff88218b281c371d1ac1
+Section: 越狱插件
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（35 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画）；
+ 信号图标（35 款主题：25 款矢量 + 10 款奇葩双卡位图（彩色 / 黑色），按真机实际卡数自动适配主卡 / 副卡，信号大小 0.50–1.30 缩放，兼容 iOS17 ST 状态栏）；
+ 蜂窝图标（25 款网络制式徽章，5G / 4G / LTE 随当前网络自动切换，蜂窝大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）；
+ WiFi 图标（25 款主题，5 套 × 5 款，随真实 WiFi 信号强度 0–3 格从内向外点亮，WiFi 大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）。
+ .
+ ⚠️ 注意：① 本版已改为标准 PreferenceBundle，可被「插件归类」类工具正常识别、分组与排序；若个别旧版归类工具仍导致设置项异常，可临时关闭该归类工具后重新进入设置；② 电池阴影效果需在系统「设置 → 电池」中关闭「电池百分比」显示。
+ .
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
+Author: 季伯腾
+Name: 季伯状态栏
+
 Package: uncar
 Version: 0.0.1-6
 Architecture: iphoneos-arm64
@@ -3505,6 +3573,51 @@ Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌
 Author: winaviation-tweaks—季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
 Name: 季伯液态 ios 27(roothide)
+
+Package: com.jiboteng.prefsorganizer
+Version: 2.0.3
+Architecture: iphoneos-arm64e
+Maintainer: 季伯腾
+Installed-Size: 576
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: roothide/com.jiboteng.prefsorganizer_2.0.3_iphoneos-arm64e.deb
+Size: 101160
+MD5sum: 29d853da0f4286366cb7782ca15dd9d4
+SHA1: a07e6e55bd8fea45372e61b0c1d9a101bb45247b
+SHA256: 336242a093c19c1bd445dd02bd089456646de87cce1570a4afd91338f270c275
+Section: 越狱插件
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页账户/个人资料模块下方的插件归类入口，支持常用收藏、拖动排序、自定义插件名称和图标，以及首页入口改名、换图标和隐藏图标。适用于 iOS 15.0–17.3.1 的无根与隐根环境。保留系统原有行数与索引，在显示层隐藏已归类插件入口；复用原生入口打开插件，不在归类页重复解析面板。
+Author: 季伯腾
+Name: 季伯归类
+
+Package: com.jiboteng.weatherclock
+Version: 2.3.14
+Architecture: iphoneos-arm64e
+Maintainer: 季伯腾
+Installed-Size: 1852
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: roothide/com.jiboteng.weatherclock_2.3.14_iphoneos-arm64e.deb
+Size: 355840
+MD5sum: 77608919dc69e210b39d4ee78086ef9f
+SHA1: fd7441d2e8931184af937130f2a9d9286958b16a
+SHA256: 6d7f310b3352fd40f720f376bf1329ca4f78c3c25582121a9e9c66fb036ff788
+Section: 越狱插件
+Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动岛模式」从灵动岛弹出，支持上下/左右位移与宽度调节。
+  卡片内容：秒级时钟、农历日期（中文数字）、实时网速、开机时长、更新时间（可单独关闭）。
+  系统信息两行两列：充电功率 / 当前电流、循环次数 / 手机温度，可逐项开关。
+  天气：当前天气、体感温度、未来三天预报与穿衣提醒，地点显示到城区/县区（填区县名即按填的显示），可开启「显示街道/乡镇」：有定位权限时自动补街道，也可手填街道/乡镇。
+  节假日倒计时，以及两条可自定义的节日/纪念日倒计时（支持只写月日，自动顺延到下一次）。
+  卡片最底部「机型 · iOS 版本」一行，机型显示为 iPhone 14 Pro Max 这类市场名称，可手填覆盖。
+  交互：主屏点空白处收起卡片、点击卡片收起（均可开关）、长按卡片直达设置页；呼出方式可选单击/双击/长按。
+  外观：自定义卡片背景色/字体颜色/透明度，行分隔线，边框跑马灯与七彩色。
+  触发热区可在设置中微调位置尺寸，带红色预览。
+  提供 rootless(无根) 与 roothide(隐根) 两种安装包，支持 iOS 15.0-17.3.1。
+Author: 季伯腾
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
+Name: 时间卡片
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
 
 Package: com.jiboteng.weatherclock
 Version: 2.3.7
@@ -4535,4 +4648,27 @@ Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
 Author: 季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
 Name: 季伯状态栏(roothide)
+
+Package: local.jibo.batteryicon
+Version: 1.0.48
+Architecture: iphoneos-arm64e
+Maintainer: 季伯腾
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
+Filename: roothide/local.jibo.batteryicon_1.0.48_iphoneos-arm64e.deb
+Size: 2069000
+MD5sum: 1f504786fe42d27f89afa2f0ccea8782
+SHA1: e930592952bbc7302c46c35daeb22a4d232c66de
+SHA256: 776bbc0efd12c80b39b3b42f8f52bf8c9c946a24cbce852e65b122d3bc25d093
+Section: 越狱插件
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（35 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画）；
+ 信号图标（35 款主题：25 款矢量 + 10 款奇葩双卡位图（彩色 / 黑色），按真机实际卡数自动适配主卡 / 副卡，信号大小 0.50–1.30 缩放，兼容 iOS17 ST 状态栏）；
+ 蜂窝图标（25 款网络制式徽章，5G / 4G / LTE 随当前网络自动切换，蜂窝大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）；
+ WiFi 图标（25 款主题，5 套 × 5 款，随真实 WiFi 信号强度 0–3 格从内向外点亮，WiFi 大小 0.50–1.30 缩放，兼容 iOS17 ST 新状态栏）。
+ .
+ ⚠️ 注意：① 本版已改为标准 PreferenceBundle，可被「插件归类」类工具正常识别、分组与排序；若个别旧版归类工具仍导致设置项异常，可临时关闭该归类工具后重新进入设置；② 电池阴影效果需在系统「设置 → 电池」中关闭「电池百分比」显示。
+ .
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
+Author: 季伯腾
+Name: 季伯状态栏
 
