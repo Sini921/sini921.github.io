@@ -2887,16 +2887,16 @@ Name: 知乎广告与按钮(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/zhhook/js.json
 
 Package: com.sini921.appstoretroller
-Version: 0.1.2-11
+Version: 0.1.2-13
 Architecture: iphoneos-arm64
 Maintainer: SINI
-Installed-Size: 1600
+Installed-Size: 1784
 Depends: mobilesubstrate (>= 0.9.5000), com.opa334.libsandy, com.opa334.ccsupport
-Filename: rootless/com.sini921.appstoretroller_0.1.2-11_iphoneos-arm64.deb
-Size: 263734
-MD5sum: f0bbdf427de7b7289e1af9898b9b8405
-SHA1: e7889bb1797355334efe0ecafc883a4716574866
-SHA256: ddb728bc57dd462266553c61d5cdc40d5d3df9fdda6e1406231bb1c030b945a2
+Filename: rootless/com.sini921.appstoretroller_0.1.2-13_iphoneos-arm64.deb
+Size: 288348
+MD5sum: 2802e7bed07cf3edb3670760dd46d4cc
+SHA1: 430861eaf721932c5fbb45933b4023810fc9619b
+SHA256: 09cea922bc05e398b2e0e7f22fadc3a756b3d8370093129328384df38e28158d
 Section: 越狱插件
 Description: 在AppStore中安装应用程序时伪装系统版本以安装需要更高系统版本的应用程序
 Author: SINI
@@ -4053,16 +4053,16 @@ Name: YTLite(roothide)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/ytlite/js.json
 
 Package: com.sini921.appstoretroller
-Version: 0.1.2-11
+Version: 0.1.2-13
 Architecture: iphoneos-arm64e
 Maintainer: SINI
-Installed-Size: 1580
+Installed-Size: 1764
 Depends: mobilesubstrate (>= 0.9.5000), com.opa334.libsandy, com.opa334.ccsupport
-Filename: roothide/com.sini921.appstoretroller_0.1.2-11_iphoneos-arm64e.deb
-Size: 261376
-MD5sum: a4696455e6f92951cd161d1d68c5e4e0
-SHA1: 7fd0beb025ddfbd2a87f8690c00cd6fc38b4f730
-SHA256: 99bad2eaac5d54134cb0d7125b10ee907827c6d98ab85f1720444ffb79a6457d
+Filename: roothide/com.sini921.appstoretroller_0.1.2-13_iphoneos-arm64e.deb
+Size: 283712
+MD5sum: 99b1ee30402482f43d6268bb3c151eb4
+SHA1: 6706d91121933457878ff6bfc8415ec4023ed013
+SHA256: ac8b9766cbe90aaed60a7b7798e6fcfd8932c4cbc0355bca006826070c07e091
 Section: 越狱插件
 Description: 在AppStore中安装应用程序时伪装系统版本以安装需要更高系统版本的应用程序
 Author: SINI
