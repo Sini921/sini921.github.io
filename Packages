@@ -85,6 +85,24 @@ Description: 设置首页账户/个人资料模块下方的插件归类入口，
 Author: 季伯腾
 Name: 季伯归类
 
+Package: com.jiboteng.prefsorganizer
+Version: 2.0.5
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 628
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: rootless/com.jiboteng.prefsorganizer_2.0.5_iphoneos-arm64.deb
+Size: 264812
+MD5sum: 03db083aabfda454801e06b4ad8550f3
+SHA1: 701e0e0fbf5ff43955a059b38a9b198e32cfafcb
+SHA256: 6ca15e6fc279402eda1ddc38349f748725ca95d810f9cb7bbaa0e833d86be96d
+Section: 越狱插件
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Author: 季伯腾
+Name: 季伯归类
+
 Package: com.jiboteng.weatherclock
 Version: 2.3.14
 Architecture: iphoneos-arm64
@@ -3589,6 +3607,24 @@ SHA256: 336242a093c19c1bd445dd02bd089456646de87cce1570a4afd91338f270c275
 Section: 越狱插件
 Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
 Description: 设置首页账户/个人资料模块下方的插件归类入口，支持常用收藏、拖动排序、自定义插件名称和图标，以及首页入口改名、换图标和隐藏图标。适用于 iOS 15.0–17.3.1 的无根与隐根环境。保留系统原有行数与索引，在显示层隐藏已归类插件入口；复用原生入口打开插件，不在归类页重复解析面板。
+Author: 季伯腾
+Name: 季伯归类
+
+Package: com.jiboteng.prefsorganizer
+Version: 2.0.5
+Architecture: iphoneos-arm64e
+Maintainer: 季伯腾
+Installed-Size: 628
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: roothide/com.jiboteng.prefsorganizer_2.0.5_iphoneos-arm64e.deb
+Size: 265396
+MD5sum: 1d1d1ca83281ea05b463f68c6cf0234a
+SHA1: 1f41481edea066f78c2dc141a91e0524f24f6529
+SHA256: 473c4d6b12cac54dcb90914bc7668f10ecbbda47de7984cc7b19eaf50d55367d
+Section: 越狱插件
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
 Author: 季伯腾
 Name: 季伯归类
 
