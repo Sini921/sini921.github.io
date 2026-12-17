@@ -41,7 +41,7 @@
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "0.0.1-5",
+                    "text": "0.0.1-6",
                     "title": "版本"
                 },
                 {
@@ -70,7 +70,7 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "markdown": "#### 版本: 0.0.1-5\n- 优化翻转动画的效果\n- 修复翻转动画与图标长按动画冲突",
+                    "markdown": "#### 版本: 0.0.1-6\n- 优化翻转动画的效果\n- 修复翻转动画与图标长按动画冲突",
                     "useSpacing": true,
                     "class": "DepictionMarkdownView"
                 },
