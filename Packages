@@ -103,6 +103,25 @@ Description: 设置首页双归类：插件归类、应用归类与飞行模式�
 Author: 季伯腾
 Name: 季伯归类
 
+Package: com.jiboteng.prefsorganizer
+Version: 2.0.9
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 828
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: rootless/com.jiboteng.prefsorganizer_2.0.9_iphoneos-arm64.deb
+Size: 230184
+MD5sum: c67f39561c3bd26e9e126e62d67bf5aa
+SHA1: e5fb5d59a8f96fb7cdd5710f891660ec54c3743f
+SHA256: bd1f895594ca664d3348e39eb27d53866e812a0d660b3aa4e66bfb53d7bcaa24
+Section: 越狱插件
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Author: 季伯腾
+Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
+Name: 季伯归类
+
 Package: com.jiboteng.weatherclock
 Version: 2.3.14
 Architecture: iphoneos-arm64
@@ -3626,6 +3645,25 @@ Section: 越狱插件
 Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
 Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
 Author: 季伯腾
+Name: 季伯归类
+
+Package: com.jiboteng.prefsorganizer
+Version: 2.0.9
+Architecture: iphoneos-arm64e
+Maintainer: 季伯腾
+Installed-Size: 828
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: roothide/com.jiboteng.prefsorganizer_2.0.9_iphoneos-arm64e.deb
+Size: 229556
+MD5sum: de9e97f4bc2d75ade5fe513c7abcf6b4
+SHA1: f650e5cc26863a45749e137e1c028cffaec6857b
+SHA256: b691fb99f7dfbf7e32b8704ee3b345b5848bf4fd70bd7ccb5aa738f7961ed03c
+Section: 越狱插件
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Author: 季伯腾
+Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
 Name: 季伯归类
 
 Package: com.jiboteng.weatherclock
