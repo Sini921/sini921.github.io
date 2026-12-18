@@ -122,6 +122,23 @@ Author: 季伯腾
 Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
 Name: 季伯归类
 
+Package: com.jiboteng.sileotranslate
+Version: 0.1.0-beta3
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 556
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: rootless/com.jiboteng.sileotranslate_0.1.0-beta3_iphoneos-arm64.deb
+Size: 52312
+MD5sum: 1bc45de116a8edee971b801b25ebbbd4
+SHA1: 893f8e448c1768befb8dc3087759e6f7a5b87a51
+SHA256: 974129427b3564bbb33a22911ef17163ff91f29477bce239f74ef19d6d9db0a4
+Section: 越狱插件
+Homepage: https://github.com/xiaohuoche1/JiboSileoTranslate
+Description: Sileo 原生详情页一键中文阅读面板。支持 MyMemory、Google Translate 公共接口及两个 LibreTranslate 公共实例按顺序回退，可在设置中分别开关。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。
+Author: 季伯腾
+Name: 季伯 sileo 翻译
+
 Package: com.jiboteng.weatherclock
 Version: 2.3.14
 Architecture: iphoneos-arm64
@@ -3665,6 +3682,23 @@ Description: 设置首页双归类：插件归类、应用归类与飞行模式�
 Author: 季伯腾
 Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
 Name: 季伯归类
+
+Package: com.jiboteng.sileotranslate
+Version: 0.1.0-beta3
+Architecture: iphoneos-arm64e
+Maintainer: 季伯腾
+Installed-Size: 556
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: roothide/com.jiboteng.sileotranslate_0.1.0-beta3_iphoneos-arm64e.deb
+Size: 52340
+MD5sum: 8478e4a0cf3c2af2d79635f22a885e26
+SHA1: be4583a9a50a8f925b42bdf66a98c7d640ed923b
+SHA256: 0059676a6aa265790a653956732d848c35d80dc0f7cbdad53e0124e3462a7126
+Section: 越狱插件
+Homepage: https://github.com/xiaohuoche1/JiboSileoTranslate
+Description: Sileo 原生详情页一键中文阅读面板。支持 MyMemory、Google Translate 公共接口及两个 LibreTranslate 公共实例按顺序回退，可在设置中分别开关。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。
+Author: 季伯腾
+Name: 季伯 sileo 翻译
 
 Package: com.jiboteng.weatherclock
 Version: 2.3.14
