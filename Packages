@@ -139,6 +139,36 @@ Description: Sileo 原生详情页一键中文阅读面板。支持 MyMemory、G
 Author: 季伯腾
 Name: 季伯 sileo 翻译
 
+Package: com.jiboteng.split
+Version: 0.7.8
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 1204
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: rootless/com.jiboteng.split_0.7.8_iphoneos-arm64.deb
+Size: 235856
+MD5sum: 094d77fdc753b488c8bacb02647af8b7
+SHA1: 11b5f827db7dae06e6e48c3b981dacb9ce6da55e
+SHA256: 40ee726b9d565941604b7e79976d726958041c6b5ef51dce5a13422d4ba2f49a
+Section: 越狱插件
+Description: 季伯分屏 —— 让 iPhone 同时开两个应用：上下分屏、悬浮小窗、全屏打开。
+ 上下分屏：两个应用各占一半，各自独立操作。拖中间药丸调比例，
+ 双击回对半，拖到最上或最下即退出那一侧。
+ 悬浮小窗：任意应用做成可拖动小窗浮在桌面，右下角缩放，
+ 贴边自动收成半隐藏的方块按钮，点一下还原；窗上横幅可随时换应用。
+ 全屏打开：面板里选一个应用，跳过窗口直接整屏拉起。
+ 关窗不杀进程：点「关闭」只收窗口，应用继续在后台跑；
+ 顶栏「结束」一次收掉所有由插件拉起的进程。
+ 选应用面板：底部卡片，常用 / 工作 / 生活 / 全部 四页，长按 ★ 换分类；
+ 支持中文名、全拼、拼音首字母搜索，点一下选中、再点一下取消。
+ 呼出方式：屏幕边缘短柄向内轻扫或轻点即出面板，长按可左右换边、
+ 上下拖动调位置；分屏时底部小白条上滑立即退出。
+ 强校验的应用改走系统原生窗格：由系统正规启动后再缩放其窗口，
+ 不再把桌面带崩。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）与隐根（roothide）双包可选。
+Author: 季伯腾
+Name: 季伯分屏
+
 Package: com.jiboteng.weatherclock
 Version: 2.3.14
 Architecture: iphoneos-arm64
@@ -218,6 +248,30 @@ Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动�
 Author: 季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
 Name: 时间卡片(rootless)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+
+Package: com.jiboteng.weatherclock
+Version: 2.4.0
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 2024
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: rootless/com.jiboteng.weatherclock_2.4.0_iphoneos-arm64.deb
+Size: 315004
+MD5sum: 89158761f8d3b35bb186e9b6896ceef5
+SHA1: 3aa9331ca81962537242a99b887e799885500888
+SHA256: 63b01000d7bd884df7b09e99dd1139230ab5768ad6bb3630c6757a1bd6176eb5
+Section: 越狱插件
+Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动岛弹出，或锁屏上常驻显示。
+ 时钟：秒级时钟、12/24 小时制、农历与节气、自定义个性名称。
+ 天气：2.4 重写，优先直连苹果系统天气同源（WeatherKit，自动复用系统天气令牌），失效时依次降级中国天气网 / itboy / Open-Meteo；当前天气、真·体感温度、三天预报、降水概率、日出日落、穿衣提醒，城市可精确到区县，支持多城市轮播。
+ 系统：实时网速、充电功率 / 剩余时间 / 电流、充电曲线、电池温度与循环次数、开机时长、存储与内存。
+ 外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
+ 其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
+ 适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
+Author: 季伯腾
+Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
+Name: 时间卡片
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
 
 Package: com.lclrc.hammerit
@@ -3700,6 +3754,36 @@ Description: Sileo 原生详情页一键中文阅读面板。支持 MyMemory、G
 Author: 季伯腾
 Name: 季伯 sileo 翻译
 
+Package: com.jiboteng.split
+Version: 0.7.8
+Architecture: iphoneos-arm64e
+Maintainer: 季伯腾
+Installed-Size: 1204
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: roothide/com.jiboteng.split_0.7.8_iphoneos-arm64e.deb
+Size: 235288
+MD5sum: a560bd9bff5361c4e021d1088a4c992b
+SHA1: a27973164b947fdb7099f4e02290995ab1405e42
+SHA256: 40aa35c0c05d3301e80b91885b4e84e6b03c9c060b975e4715c332d601807d45
+Section: 越狱插件
+Description: 季伯分屏 —— 让 iPhone 同时开两个应用：上下分屏、悬浮小窗、全屏打开。
+ 上下分屏：两个应用各占一半，各自独立操作。拖中间药丸调比例，
+ 双击回对半，拖到最上或最下即退出那一侧。
+ 悬浮小窗：任意应用做成可拖动小窗浮在桌面，右下角缩放，
+ 贴边自动收成半隐藏的方块按钮，点一下还原；窗上横幅可随时换应用。
+ 全屏打开：面板里选一个应用，跳过窗口直接整屏拉起。
+ 关窗不杀进程：点「关闭」只收窗口，应用继续在后台跑；
+ 顶栏「结束」一次收掉所有由插件拉起的进程。
+ 选应用面板：底部卡片，常用 / 工作 / 生活 / 全部 四页，长按 ★ 换分类；
+ 支持中文名、全拼、拼音首字母搜索，点一下选中、再点一下取消。
+ 呼出方式：屏幕边缘短柄向内轻扫或轻点即出面板，长按可左右换边、
+ 上下拖动调位置；分屏时底部小白条上滑立即退出。
+ 强校验的应用改走系统原生窗格：由系统正规启动后再缩放其窗口，
+ 不再把桌面带崩。
+ 适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）与隐根（roothide）双包可选。
+Author: 季伯腾
+Name: 季伯分屏
+
 Package: com.jiboteng.weatherclock
 Version: 2.3.14
 Architecture: iphoneos-arm64e
@@ -3779,6 +3863,30 @@ Description: 点击状态栏时间块弹出时间卡片，也可开启「灵动�
 Author: 季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/weatherclock.png
 Name: 时间卡片(roothide)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+
+Package: com.jiboteng.weatherclock
+Version: 2.4.0
+Architecture: iphoneos-arm64e
+Maintainer: 季伯腾
+Installed-Size: 2024
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: roothide/com.jiboteng.weatherclock_2.4.0_iphoneos-arm64e.deb
+Size: 318632
+MD5sum: 36df54e48c4b03cae5ebba642eaad5f6
+SHA1: 4ece77e23949f9756d8d7f72fcc011c4251bafef
+SHA256: d3c83646b298121cd7b3195998c439748ea3ce7ca84c5b4ad8375548f0909914
+Section: 越狱插件
+Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动岛弹出，或锁屏上常驻显示。
+ 时钟：秒级时钟、12/24 小时制、农历与节气、自定义个性名称。
+ 天气：2.4 重写，优先直连苹果系统天气同源（WeatherKit，自动复用系统天气令牌），失效时依次降级中国天气网 / itboy / Open-Meteo；当前天气、真·体感温度、三天预报、降水概率、日出日落、穿衣提醒，城市可精确到区县，支持多城市轮播。
+ 系统：实时网速、充电功率 / 剩余时间 / 电流、充电曲线、电池温度与循环次数、开机时长、存储与内存。
+ 外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
+ 其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
+ 适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
+Author: 季伯腾
+Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
+Name: 时间卡片
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
 
 Package: com.mrgcgamer.libgcuniversal
