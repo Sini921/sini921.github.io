@@ -139,6 +139,23 @@ Description: Sileo 原生详情页一键中文阅读面板。支持 MyMemory、G
 Author: 季伯腾
 Name: 季伯 sileo 翻译
 
+Package: com.jiboteng.sileotranslate
+Version: 0.1.0-beta7
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 556
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: rootless/com.jiboteng.sileotranslate_0.1.0-beta7_iphoneos-arm64.deb
+Size: 55360
+MD5sum: ed42f454674435158c7ef72854532a95
+SHA1: 3ac302e5c70f5b95979c84513a0a0b34e2e99459
+SHA256: d139261497124e23c86b5a934b622d976bebd4c1815e50c364b4537683495196
+Section: 越狱插件
+Homepage: https://github.com/xiaohuoche1/JiboSileoTranslate
+Description: Sileo 原生详情页一键中文阅读面板。全程免费：必应翻译（免密钥、国内直连）→ MyMemory 公共接口按顺序回退，不需要账号、密钥或付费。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。
+Author: 季伯腾
+Name: 季伯 sileo 翻译
+
 Package: com.jiboteng.split
 Version: 0.7.8
 Architecture: iphoneos-arm64
@@ -3751,6 +3768,23 @@ SHA256: 0059676a6aa265790a653956732d848c35d80dc0f7cbdad53e0124e3462a7126
 Section: 越狱插件
 Homepage: https://github.com/xiaohuoche1/JiboSileoTranslate
 Description: Sileo 原生详情页一键中文阅读面板。支持 MyMemory、Google Translate 公共接口及两个 LibreTranslate 公共实例按顺序回退，可在设置中分别开关。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。
+Author: 季伯腾
+Name: 季伯 sileo 翻译
+
+Package: com.jiboteng.sileotranslate
+Version: 0.1.0-beta7
+Architecture: iphoneos-arm64e
+Maintainer: 季伯腾
+Installed-Size: 556
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: roothide/com.jiboteng.sileotranslate_0.1.0-beta7_iphoneos-arm64e.deb
+Size: 55320
+MD5sum: 3aa4e34e8159831bb5aceb1a94072874
+SHA1: 62eb6dfa2af420b35cb9fde1234e6c193d7e0250
+SHA256: e60caa401531d8d24c260be1779c42715f65d24aba76df1a02b5d2e8a932dc88
+Section: 越狱插件
+Homepage: https://github.com/xiaohuoche1/JiboSileoTranslate
+Description: Sileo 原生详情页一键中文阅读面板。全程免费：必应翻译（免密钥、国内直连）→ MyMemory 公共接口按顺序回退，不需要账号、密钥或付费。iOS 15.0–17.3.1 为适配目标，非全机型验证承诺。
 Author: 季伯腾
 Name: 季伯 sileo 翻译
 
