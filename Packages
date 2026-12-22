@@ -327,6 +327,31 @@ Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
 Name: 时间卡片
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
 
+Package: com.jiboteng.weatherclock
+Version: 2.4.1
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 2044
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: rootless/com.jiboteng.weatherclock_2.4.1_iphoneos-arm64.deb
+Size: 314328
+MD5sum: 66428fd549181728ac2dcb4f77b585bd
+SHA1: 6e20bea6560980cc85d62dd84993955c87d425c9
+SHA256: 604b57201b6663f6b1977e5a75c5bf4cfc2363edc8a83a5ebe9d8a96e94a91ae
+Section: 越狱插件
+Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动岛弹出，或锁屏上常驻显示。
+ 时钟：秒级时钟、12/24 小时制、农历与节气、自定义个性名称。
+ 天气：2.4 重写，优先直连苹果系统天气同源（WeatherKit，自动复用系统天气令牌），失效时依次降级中国天气网 / itboy / Open-Meteo；按设置里填写的城市取天气（支持区县、多城市轮播）；当前天气、真·体感温度、三天预报、降水概率、日出日落、穿衣提醒，城市可精确到区县，支持多城市轮播。
+ 系统：实时网速、充电功率 / 剩余时间 / 电流、充电曲线、电池温度与循环次数、开机时长、存储与内存。
+ 外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
+ 其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
+ 2.4.1：修复同名区县串省造成的温度异常（改 Apple 地理编码并清旧坐标缓存），下线自动定位与定位自检，天气只按设置里填写的城市取。
+ 适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
+Author: 季伯腾
+Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
+Name: 时间卡片
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+
 Package: com.lclrc.hammerit
 Version: 1.7.1
 Architecture: iphoneos-arm64
@@ -4025,6 +4050,31 @@ Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动�
  系统：实时网速、充电功率 / 剩余时间 / 电流、充电曲线、电池温度与循环次数、开机时长、存储与内存。
  外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
  其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
+ 适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
+Author: 季伯腾
+Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
+Name: 时间卡片
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/weatherclock/js.json
+
+Package: com.jiboteng.weatherclock
+Version: 2.4.1
+Architecture: iphoneos-arm64e
+Maintainer: 季伯腾
+Installed-Size: 2044
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: roothide/com.jiboteng.weatherclock_2.4.1_iphoneos-arm64e.deb
+Size: 314512
+MD5sum: 4e1f60138111fe081e1891dd95d97626
+SHA1: 897645fd3792eebce55d3bed1705ba6df17b9644
+SHA256: d7702aca4b1b34bc2427b743e8d802929e34ca82e5090e03c2c85efb775100fe
+Section: 越狱插件
+Description: 点状态栏时间块弹出天气时钟卡片，也可以从灵动岛弹出，或锁屏上常驻显示。
+ 时钟：秒级时钟、12/24 小时制、农历与节气、自定义个性名称。
+ 天气：2.4 重写，优先直连苹果系统天气同源（WeatherKit，自动复用系统天气令牌），失效时依次降级中国天气网 / itboy / Open-Meteo；按设置里填写的城市取天气（支持区县、多城市轮播）；当前天气、真·体感温度、三天预报、降水概率、日出日落、穿衣提醒，城市可精确到区县，支持多城市轮播。
+ 系统：实时网速、充电功率 / 剩余时间 / 电流、充电曲线、电池温度与循环次数、开机时长、存储与内存。
+ 外观：主题预设（含液态玻璃）、时段自动换肤、天气氛围动效、边框跑马灯、行顺序与配色自定义。
+ 其它：节假日与自定义纪念日倒计时、灵动岛歌词、方案预设与设置备份。
+ 2.4.1：修复同名区县串省造成的温度异常（改 Apple 地理编码并清旧坐标缓存），下线自动定位与定位自检，天气只按设置里填写的城市取。
  适配 iOS 15.0–17.3.1，提供无根（rootless）与隐根（roothide）两种安装包。作者：季伯腾
 Author: 季伯腾
 Icon: https://aka.doubaocdn.com/s/jkhebBZpKa
