@@ -68,6 +68,25 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
 Name: 季伯液态 ios 27(rootless)
 
 Package: com.jiboteng.prefsorganizer
+Version: 2.0.16
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 828
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: rootless/com.jiboteng.prefsorganizer_2.0.16_iphoneos-arm64.deb
+Size: 229532
+MD5sum: 39b7a1cf0e92c6c41ea6c8d09ba54d6f
+SHA1: 05631e30a8619c758898d1bac387edad326e58bd
+SHA256: f84fc1442d7fac4165af1b52869cb823739e7a0f920d618b2480c6c4fbb36d48
+Section: 越狱插件
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Author: 季伯腾
+Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
+Name: 季伯归类
+
+Package: com.jiboteng.prefsorganizer
 Version: 2.0.3
 Architecture: iphoneos-arm64
 Maintainer: 季伯腾
@@ -185,6 +204,23 @@ Description: 季伯分屏 —— 让 iPhone 同时开两个应用：上下分屏
  适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）与隐根（roothide）双包可选。
 Author: 季伯腾
 Name: 季伯分屏
+
+Package: com.jiboteng.touchviz
+Version: 4.3.5
+Architecture: iphoneos-arm64
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 3708
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.touchvis
+Filename: rootless/com.jiboteng.touchviz_4.3.5_iphoneos-arm64.deb
+Size: 736328
+MD5sum: cfccc7726dd2fc97df1380c2b34eefdd
+SHA1: f3d5a3e77c5fd27ade38e357983e103b7ed83d44
+SHA256: a823001b4b62eea92d7f564c9fb41b4a82b9d0d6b0ab7016cf577f83f35a0c5d
+Section: 越狱插件
+Description: 把每一次点按和滑动都画在屏幕上，支持跟踪、笔刷、变形与自定义图片四种触摸特效
+Author: winaviation-tweaks—季伯腾
+Name: 季伯触影
 
 Package: com.jiboteng.weatherclock
 Version: 2.3.14
@@ -3736,6 +3772,25 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
 Name: 季伯液态 ios 27(roothide)
 
 Package: com.jiboteng.prefsorganizer
+Version: 2.0.16
+Architecture: iphoneos-arm64e
+Maintainer: 季伯腾
+Installed-Size: 828
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: roothide/com.jiboteng.prefsorganizer_2.0.16_iphoneos-arm64e.deb
+Size: 229724
+MD5sum: 18c4f4a653099d6ffbd5bfa653f67cee
+SHA1: 401a4bf9b3af297754cbd1a5db3f57b0a9302c90
+SHA256: 9e9bc1e068abddb237f7c0af8e4c7b1f145c4ebcc7652ef19e7e684b9c0f2b62
+Section: 越狱插件
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Author: 季伯腾
+Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
+Name: 季伯归类
+
+Package: com.jiboteng.prefsorganizer
 Version: 2.0.3
 Architecture: iphoneos-arm64e
 Maintainer: 季伯腾
@@ -3853,6 +3908,23 @@ Description: 季伯分屏 —— 让 iPhone 同时开两个应用：上下分屏
  适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）与隐根（roothide）双包可选。
 Author: 季伯腾
 Name: 季伯分屏
+
+Package: com.jiboteng.touchviz
+Version: 4.3.5
+Architecture: iphoneos-arm64e
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 3708
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.touchvis
+Filename: roothide/com.jiboteng.touchviz_4.3.5_iphoneos-arm64e.deb
+Size: 736840
+MD5sum: 779632ba4cf609264c5f310d30f7b448
+SHA1: a5b3d44618c29fd078d8594dbb163ae1a34c6c6d
+SHA256: d22bd6e63182f499661b0f04bbe134d216514909a15ce31fab5504a7b1ab3c8d
+Section: 越狱插件
+Description: 把每一次点按和滑动都画在屏幕上，支持跟踪、笔刷、变形与自定义图片四种触摸特效
+Author: winaviation-tweaks—季伯腾
+Name: 季伯触影
 
 Package: com.jiboteng.weatherclock
 Version: 2.3.14
