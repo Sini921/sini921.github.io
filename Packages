@@ -49,6 +49,22 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/bordermarquee.png
 Name: 季伯灯(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/bordermarquee/js.json
 
+Package: com.jiboteng.bordermarquee
+Version: 0.4.35-test
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 616
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: rootless/com.jiboteng.bordermarquee_0.4.35-test_iphoneos-arm64.deb
+Size: 147676
+MD5sum: c57a3d94bbda637d05aafc7ab3e2f831
+SHA1: 14bfdf345a5e094f6fdf9a44ad17f059210ab475
+SHA256: 1813e1d995c915a3b112f790bb618c42ffa3ffecd189ad005809d0bac34c8873
+Section: 越狱插件
+Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
+Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+Name: 季伯灯
+
 Package: com.jiboteng.jiboyetai
 Version: 2.0
 Architecture: iphoneos-arm64
@@ -67,6 +83,23 @@ Author: winaviation-tweaks—季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
 Name: 季伯液态 ios 27(rootless)
 
+Package: com.jiboteng.jiboyetai
+Version: 2.4
+Architecture: iphoneos-arm64
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 3820
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Filename: rootless/com.jiboteng.jiboyetai_2.4_iphoneos-arm64.deb
+Size: 989784
+MD5sum: 71302fa8d137a409272aa298f0517a48
+SHA1: ad8f368cf7344f7d8c0895db637dd919482c0405
+SHA256: fca1ff6e507fb8fab0e0b355614672e6d8ecab5e688021473509672e8d935df5
+Section: 越狱插件
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Author: winaviation-tweaks—季伯腾
+Name: 季伯液态 ios 27
+
 Package: com.jiboteng.prefsorganizer
 Version: 2.0.16
 Architecture: iphoneos-arm64
@@ -84,6 +117,25 @@ Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
 Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
 Author: 季伯腾
 Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
+Name: 季伯归类
+
+Package: com.jiboteng.prefsorganizer
+Version: 2.0.23
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 916
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: rootless/com.jiboteng.prefsorganizer_2.0.23_iphoneos-arm64.deb
+Size: 292612
+MD5sum: 7bf1d44496633eda3b74c62a551c5951
+SHA1: 68a7b9d629ffe34e65b7e44f4e786e57bf053047
+SHA256: 2f53058415aa722cce61ddf8e966a9b7a4f52c47f2dcdf7faacd912160586335
+Section: 越狱插件
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Author: 季伯腾
+Icon: https://xiaohuoche1.github.io/jibo-repo/organizer-icon.png
 Name: 季伯归类
 
 Package: com.jiboteng.prefsorganizer
@@ -3778,6 +3830,22 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/bordermarquee.png
 Name: 季伯灯(roothide)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/bordermarquee/js.json
 
+Package: com.jiboteng.bordermarquee
+Version: 0.4.35-test
+Architecture: iphoneos-arm64e
+Maintainer: 季伯腾
+Installed-Size: 616
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Filename: roothide/com.jiboteng.bordermarquee_0.4.35-test_iphoneos-arm64e.deb
+Size: 147636
+MD5sum: f18fbea7424ffe7f00e95d33dd87965e
+SHA1: 89da965e3ba5ba003ffc239a193863880ad91d7e
+SHA256: 9ca5462cd9f1c50c8f7334d43dfb6bcdef08b63ea22978305247f9a51e9d480a
+Section: 越狱插件
+Description: 屏幕四边 LED 跑马灯，灯带贴合屏幕真实圆角。16 种灯效：彩色渐变、呼吸、追光流星、霓虹、氛围、爆闪、流水、屏幕流水灯、常亮静止、七彩呼吸、七彩爆闪、七彩渐变、七彩追光流星，以及沿屏绕行的环绕跑马灯、双向对流、乒乓往返，流水模式可选全彩、暖色、冷色、荧光配色。可调亮度、光晕、灯带宽度、速度与方向；常态显示或仅充电时亮起，来通知时自动整圈亮一下并可设时长。刘海机型可开灯带绕行，在刘海处下凹绕着刘海跑，宽度可调；另有灵动岛环（独立开关，大小与左右上下可调）、全屏 App 自动隐藏、夜间定时熄灭、低电量红闪，设置页带实时预览与通知灯效测试，内置一键添加作者源。适配 iOS 15.0–17.3.1，rootless / roothide 双包。
+Icon: https://xiaohuoche1.github.io/jibo-repo/bordermarquee-icon.png
+Name: 季伯灯
+
 Package: com.jiboteng.jiboyetai
 Version: 2.0
 Architecture: iphoneos-arm64e
@@ -3796,6 +3864,23 @@ Author: winaviation-tweaks—季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/jiboyetai.png
 Name: 季伯液态 ios 27(roothide)
 
+Package: com.jiboteng.jiboyetai
+Version: 2.4
+Architecture: iphoneos-arm64e
+Maintainer: winaviation-tweaks—季伯腾
+Installed-Size: 3772
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 26.0), preferenceloader
+Filename: roothide/com.jiboteng.jiboyetai_2.4_iphoneos-arm64e.deb
+Size: 986016
+MD5sum: 1cd72313881146bf317967a1b1b93d48
+SHA1: 888b216d31fcced13851aff0a083d1db5af2f6a2
+SHA256: 2728e93264bbf2b7a5b4d37224a4645310aa8218e62fa817059213bc9870a2bf
+Section: 越狱插件
+Description: iOS 27 风格液态玻璃（Liquid Glass）全局效果，覆盖桌面、锁屏、控制中心与系统控件。
+ 声明：本人仅对原工程做汉化与 UI 修改，未改动核心功能逻辑；原工程版权与著作权归 winaviation-tweaks 所有。
+Author: winaviation-tweaks—季伯腾
+Name: 季伯液态 ios 27
+
 Package: com.jiboteng.prefsorganizer
 Version: 2.0.16
 Architecture: iphoneos-arm64e
@@ -3813,6 +3898,25 @@ Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
 Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
 Author: 季伯腾
 Icon: https://raw.githubusercontent.com/xiaohuoche1/JBPrefsOrganizer2/tmp/organizer-206-controls/Organizer/layout/Library/Application%20Support/JBOOrganizer/PackageIcon.png
+Name: 季伯归类
+
+Package: com.jiboteng.prefsorganizer
+Version: 2.0.23
+Architecture: iphoneos-arm64e
+Maintainer: 季伯腾
+Installed-Size: 916
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0), firmware (<< 17.3.2)
+Conflicts: net.angelxwind.preferenceorganizer2, com.kulinichx.preferenceorganizer2rh, com.sull.preferenceorganizer2
+Filename: roothide/com.jiboteng.prefsorganizer_2.0.23_iphoneos-arm64e.deb
+Size: 291420
+MD5sum: e68bece099ed4072307e4b32d831c3b7
+SHA1: 7987f2dbf63d09564d9e22677eeed18ef404d749
+SHA256: b841628a74bf05412d3f1d3cf3a6fc0a3c736db3ffd7904bc186d635239f5469
+Section: 越狱插件
+Homepage: https://github.com/xiaohuoche1/JBPrefsOrganizer2
+Description: 设置首页双归类：插件归类、应用归类与飞行模式拼接。两套列表独立搜索、收藏、拖动排序、自定义名称及图标，点击打开原生设置。
+Author: 季伯腾
+Icon: https://xiaohuoche1.github.io/jibo-repo/organizer-icon.png
 Name: 季伯归类
 
 Package: com.jiboteng.prefsorganizer
