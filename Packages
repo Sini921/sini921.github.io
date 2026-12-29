@@ -3737,6 +3737,24 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/dockx.png
 Name: DockX(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/dockx/js.json
 
+Package: com.ylr.flowvpn
+Version: 1.0.21
+Architecture: iphoneos-arm64
+Maintainer: FlowVPN
+Installed-Size: 612
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.ylr.dlowvpn, local.flowvpn.roothide, com.snail.autovpn.global, com.snail.autovpn.rootless, com.snail.autovpn.roothide
+Replaces: com.ylr.dlowvpn, local.flowvpn.roothide
+Filename: rootless/com.ylr.flowvpn_1.0.21_iphoneos-arm64.deb
+Size: 70470
+MD5sum: 76d26574286c8da9db52b17e5808935b
+SHA1: f66d7d845b8b1407287f233002b186e1a91f2ad8
+SHA256: 4e9caba9dd86c274c29307cbcb234c05e831890180285cfe748895bac87b9d31
+Section: 越狱插件
+Description: VPN自己选择开与关，这个我是真爱了
+Author: ylr
+Name: FlowVPN
+
 Package: libskittycolor
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -5175,6 +5193,24 @@ Author: SINI
 Icon: https://sini921.github.io/repo/sileodepiction/icon/zoomanimation.png
 Name: ZoomAnimation(roothide)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/zoomanimation/js.json
+
+Package: com.ylr.flowvpn
+Version: 1.0.21
+Architecture: iphoneos-arm64e
+Maintainer: FlowVPN
+Installed-Size: 612
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.ylr.dlowvpn, local.flowvpn.roothide, com.snail.autovpn.global, com.snail.autovpn.rootless, com.snail.autovpn.roothide
+Replaces: com.ylr.dlowvpn, local.flowvpn.roothide
+Filename: roothide/com.ylr.flowvpn_1.0.21_iphoneos-arm64e.deb
+Size: 68868
+MD5sum: 88bf33bde5c983e18a7f1c66437c78ad
+SHA1: aed3016278cda7b54585c7ef997f694469996892
+SHA256: e807e87ea29bf3db3f85100e7ccb63655dfba59af4eb4341c7409d5fbac869e0
+Section: 越狱插件
+Description: VPN自己选择开与关，这个我是真爱了
+Author: ylr
+Name: FlowVPN
 
 Package: local.jibo.batteryicon
 Version: 1.0.33
