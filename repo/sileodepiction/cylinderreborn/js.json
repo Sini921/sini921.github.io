@@ -69,12 +69,12 @@
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "1.2.0-1",
+                    "text": "1.2.1-1",
                     "title": "版本"
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "2026年10月22日",
+                    "text": "2026年12月31日",
                     "title": "更新日期"
                 },
                 {
@@ -93,6 +93,14 @@
                     "action": "https://t.me/jibozhijia",
                     "openExternal": 1,
                     "class": "DepictionButtonView"
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "markdown": "#### 版本: 1.2.1-1\n- 同步原作者的更新\n- 修复重新启动或两次快速滑动后图标变形的问题\n- 使用单个图标修复页面上的 Blinds、Bubble 和 Suck\n- 当主屏幕滚动时，继续关闭其图标上的文件夹\n- 在解锁动画期间滑动时，保持图标顺序和动画\n- 提前构建下一页的图标，以便滑动开始更顺畅",
+                    "useSpacing": true,
+                    "class": "DepictionMarkdownView"
                 },
                 {
                     "class": "DepictionSeparatorView"

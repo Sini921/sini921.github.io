@@ -3305,6 +3305,24 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/cylinderreborn.png
 Name: CylinderReborn(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/cylinderreborn/js.json
 
+Package: com.sini921.cylinderreborn
+Version: 1.2.1-1
+Architecture: iphoneos-arm64
+Maintainer: Ryan Nair & SINI
+Installed-Size: 1808
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.6011), preferenceloader
+Filename: rootless/com.sini921.cylinderreborn_1.2.1-1_iphoneos-arm64.deb
+Size: 333224
+MD5sum: e20cd7f414457a12956fea1be9ac78ab
+SHA1: 280ae5ba9bff97123c9404e541dbce61a592e4dd
+SHA256: db9c74490d9243eae02440e1f7356e095bd9b83d55521892ddff3be638122100
+Section: 越狱插件
+Description: 有点意思的桌面图标动画，基于开源优化编译，修正汉化，适配支持roothide。
+Author: Ryan Nair & SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/cylinderreborn.png
+Name: CylinderReborn(rootless)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/cylinderreborn/js.json
+
 Package: com.sini921.donut
 Version: 0.0.1-2
 Architecture: iphoneos-arm64
@@ -4756,6 +4774,24 @@ Size: 337444
 MD5sum: 37e6fd43a47b8d7cc07f73e8b4f410e4
 SHA1: 7968153a6e2db9ba2f8cad573ad6fe8d8078836f
 SHA256: 014d12ea5cbf591f8e2c45db74c9a733e4c3229bb3055e3afcedf3e2c9c523df
+Section: 越狱插件
+Description: 有点意思的桌面图标动画，基于开源优化编译，修正汉化，适配支持roothide。
+Author: Ryan Nair & SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/cylinderreborn.png
+Name: CylinderReborn(roothide)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/cylinderreborn/js.json
+
+Package: com.sini921.cylinderreborn
+Version: 1.2.1-1
+Architecture: iphoneos-arm64e
+Maintainer: Ryan Nair & SINI
+Installed-Size: 1792
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.6011), preferenceloader
+Filename: roothide/com.sini921.cylinderreborn_1.2.1-1_iphoneos-arm64e.deb
+Size: 329404
+MD5sum: 2b134b72df0e74ed2b2e2d435630addb
+SHA1: 14729f81c23914375e643d010a60339ac1b2170f
+SHA256: 2da08c090fe1ec78a1cc0c74acc46159788720c6a877c2b3f54df2f3dc83a18b
 Section: 越狱插件
 Description: 有点意思的桌面图标动画，基于开源优化编译，修正汉化，适配支持roothide。
 Author: Ryan Nair & SINI
