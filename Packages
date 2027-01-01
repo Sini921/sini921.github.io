@@ -257,6 +257,22 @@ Description: 季伯分屏 —— 让 iPhone 同时开两个应用：上下分屏
 Author: 季伯腾
 Name: 季伯分屏
 
+Package: com.jiboteng.split
+Version: 1.0.6
+Architecture: iphoneos-arm64
+Maintainer: 季伯腾
+Installed-Size: 1692
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Filename: rootless/com.jiboteng.split_1.0.6_iphoneos-arm64.deb
+Size: 501148
+MD5sum: 8ebd71e96ee4a7b0b3c686e36d61db2c
+SHA1: 940b2d2141494fbd0a975508007c6659cc6855fc
+SHA256: f68bdd2c2fbc2ea116d775f8d05ab9ff90a3fce539aa22843af49fdbb4aff45f
+Section: 越狱插件
+Description: 从屏幕边缘短柄呼出面板，选个应用就能上下分屏、悬浮小窗或全屏打开。
+Author: 季伯腾
+Name: 季伯分屏
+
 Package: com.jiboteng.touchviz
 Version: 4.3.5
 Architecture: iphoneos-arm64
@@ -4107,6 +4123,22 @@ Description: 季伯分屏 —— 让 iPhone 同时开两个应用：上下分屏
  强校验的应用改走系统原生窗格：由系统正规启动后再缩放其窗口，
  不再把桌面带崩。
  适配 iOS 15.0 - 17.3.1，无根（Dopamine 等）与隐根（roothide）双包可选。
+Author: 季伯腾
+Name: 季伯分屏
+
+Package: com.jiboteng.split
+Version: 1.0.6
+Architecture: iphoneos-arm64e
+Maintainer: 季伯腾
+Installed-Size: 1956
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Filename: roothide/com.jiboteng.split_1.0.6_iphoneos-arm64e.deb
+Size: 501412
+MD5sum: a0c96b0b3931b367a31e0c7641b539b0
+SHA1: 8a43a05e15d4426444fcf9713fe95abb5813ea43
+SHA256: 9a2dfd0668d893c462c97f568022aae740d0e05e2e9da96e270ea3ab621c9a68
+Section: 越狱插件
+Description: 从屏幕边缘短柄呼出面板，选个应用就能上下分屏、悬浮小窗或全屏打开。
 Author: 季伯腾
 Name: 季伯分屏
 
